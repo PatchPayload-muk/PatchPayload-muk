@@ -10,11 +10,11 @@
 ┌──(umar㉿security)-[~]
 $ whoami
 Muhammad Umar Khan
-$ role
+$ cat role.txt
 Cyber Security Student | SOC Analyst
-$ certification
+$ cat certification.txt
 Google Cybersecurity Professional Certificate
-$ university
+$ cat university.txt
 FAST NUCES ISLAMABAD
 ```
 
