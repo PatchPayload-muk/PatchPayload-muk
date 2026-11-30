@@ -6,7 +6,7 @@
 </div>
 
 
-```bash
+<pre>
 ┌──(umar㉿security)-[~]
 $ whoami
 Muhammad Umar Khan
@@ -16,8 +16,9 @@ $ cat certification.txt
 Google Cybersecurity Professional Certificate
 $ cat university.txt
 FAST NUCES ISLAMABAD
-```bash
+</pre>
 
+</div>
 
 
 <br>
